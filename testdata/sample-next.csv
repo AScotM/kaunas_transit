@@ -1,0 +1,4 @@
+Transportas,Marsrutas,ReisoID,MasinosNumeris,Ilguma,Platuma,Greitis,Azimutas,ReisoPradziaMinutemis,NuokrypisSekundemis,MatavimoLaikas,MasinosTipas,
+Autobusai,48B,synthetic-trip-001,9001,23914000,54902000,24,180,840,100,51060,S,
+Troleibusai,4,synthetic-trip-002,9002,23930000,54910000,0,90,830,-20,51060,S,
+Autobusai,69B,synthetic-trip-003,9004,23918000,54891000,18,270,840,30,51060,S,
